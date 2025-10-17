@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NVIDIA Interface</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Orbitron', sans-serif;
+            background-color: black;
+            color: white;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 40px;
+        }
+
+        .logo-parent img {
+            width: 90px;
+            height: 55px;
+            border-radius: 0%;
+        }
+
+        .navbar-links {
+            display: flex;
+            justify-content: space-evenly;
+            width: 70%;
+        }
+
+        .navbar-links a {
+            text-decoration: none;
+            color: white;
+            font-size: 1.3rem;
+            font-weight: 800;
+            transition: color 0.3s ease;
+        }
+
+        .navbar-links a:hover {
+            color: #76b900; 
+        }
+
+        .Shop {
+            background-color: #76b900;
+            color: black;
+            padding: 10px 25px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+        .Shop:hover {
+            background-color: black;
+            color: #76b900;
+            border: 2px solid #76b900;
+        }
+        .web-developer-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 5% 8%;
+            background: linear-gradient(90deg, black 60%, #0a0a0a);
+        }
+        .web-developer {
+            width: 45%;
+        }
+        .web-developer h1 {
+            font-size: 2.5rem;
+            font-weight: 900;
+            color: #76b900;
+        }
+        .web-developer p {
+            color: white;
+            font-size: 1.1rem;
+            text-align: justify;
+            line-height: 1.5;
+        }
+        .web-developer-links {
+            margin-top: 20px;
+        }
+        .web-developer-links a {
+            background-color: #76b900;
+            color: black;
+            padding: 10px 20px;
+            border-radius: 25px;
+            text-decoration: none;
+            margin-right: 15px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+        .web-developer-links a:hover {
+            background-color: black;
+            color: #76b900;
+            border: 2px solid #76b900;
+        }
+        .my-profile {
+            width: 50%;
+            border-radius: 15px;
+            box-shadow: 0px 0px 20px #76b90077;
+        }
+
+        @media (max-width: 900px) {
+            .web-developer-container {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .web-developer, .my-profile {
+                width: 100%;
+            }
+            }
+            .about-me {
+            width: 45%;
+        }
+
+        .about-me h2 {
+            color: cadetblue;
+        }
+
+        .about-me p {
+            font-size: 0.9rem;
+            line-height: 1.8;
+        }
+        .about-left{
+            position: relative;
+        }
+        .project-count{
+            position: absolute;
+            bottom: 0%;
+            right: 15%;
+            padding: 10px;
+            border-radius: 10px;
+            background-color: white;
+        }
+        .project-count p{
+            color: cadetblue;
+        }
+        .about-my-profile{
+            width: 75%;
+        }
+        
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <a href="" class="logo-parent">
+            <img src="https://s3.amazonaws.com/cms.ipressroom.com/219/files/20224/62756943b3aed35505d6503f_NVIDIA-logo-BL/NVIDIA-logo-BL_thmb.jpg" 
+            alt="">
+        </a>
+
+        <div class="navbar-links">
+            <a href="">Home</a>
+            <a href="">About</a>
+            <a href="">Products</a>
+            <a href="">Performance</a>
+            <a href="">Drivers</a>
+            <a href="">Support</a>
+        </div>
+
+        <a href="" class="Shop">Shop</a>
+    </nav>
+
+    <div class="web-developer-container">
+        <div class="web-developer">
+            <h1>PERFORMANCE BEYOND LIMITS</h1>
+            <p>Experience next-generation computing power engineered for AI, data science, and gaming excellence. NVIDIA redefines performance with innovation, speed, and precision.</p>
+            <div class="web-developer-links">
+                <a href="">LEARN MORE</a>
+                <a href="">MODELS</a>
+            </div>
+        </div>
+
+        <img class="my-profile"
+            src="https://www.nvidia.com/content/dam/en-zz/Solutions/studio/products/nvidia-studio-products-apps-3c33-600x336-p@2x.jpg"
+            alt="NVIDIA GPU">
+    </div>
+<div class="web-developer-container about-me-container">
+        <div class="about-left">
+            <img class="about-my-profile"
+                src="https://www.investopedia.com/thmb/cSfLtCLcsMfIDDwZNx_1LLaiSxo=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/GettyImages-2195792573-7eb57247bd91408ca5d4f86c98d299c8.jpg"
+                 alt="">
+            <div class="project-count">
+                
+            </div>
+        </div>
+
+        <div class="about-me">
+          <section id="about-nvidia" style="background-color:black; color:white; padding:8% 12%; font-family:'Orbitron',sans-serif;">
+
+    <h3 style="color:#76b900; font-size:1.3rem;">About Us</h3>
+
+    <h1 style="color:#76b900; font-size:2rem; font-weight:900;">We are NVIDIA — </h1>
+
+    <p style="font-size:1rem; line-height:1.7; color:white; max-width:900px;">
+        NVIDIA is a global technology company known for pioneering GPU-accelerated computing. 
+        Founded in 1993, we’ve revolutionized the way computers process graphics and data  
+        powering breakthroughs in gaming, artificial intelligence, data science, and high-performance computing. 
+        Our mission is to drive innovation that transforms industries, enriches lives, 
+        and creates a smarter, more connected future.
+    </p>
+
+    <h2 style="color:#76b900; font-size:1.5rem; margin-top:40px;">Smart Work</h2>
+    <p style="font-size:1rem; line-height:1.7; color:white; max-width:800px;">
+        Our success is built on a foundation of precision, creativity, and relentless innovation. 
+        From developing the world’s most advanced GPUs to designing AI supercomputers, 
+    </p>
+
+    <h2 style="color:#76b900; font-size:1.5rem; margin-top:40px;">Modern Innovation</h2>
+    <p style="font-size:1rem; line-height:1.7; color:white; max-width:800px;">
+        NVIDIA drives modern technology evolution with platforms that empower 
+        industries like robotics, healthcare, automotive,etc..Innovation isn’t just our goal it’s our identity.
+    </p>
+</section>
+
+        </div>
+</body>
+
+</html>
